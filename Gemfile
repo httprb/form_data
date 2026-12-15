@@ -26,7 +26,8 @@ group :test do
 end
 
 group :sig do
-  gem "steep"
+  # Steep 2.2 requires Ruby 3.3 or later
+  gem "steep", ">= 2.2" if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.3")
 end
 
 group :doc do

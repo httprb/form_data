@@ -1,7 +1,7 @@
 module HTTP
   module FormData
     module Readable
-      @io: StringIO | CompositeIO
+      @io: StringIO | CompositeIO | ::File
 
       # Returns IO content as a String
       def to_s: () -> String

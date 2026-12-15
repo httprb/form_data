@@ -62,7 +62,9 @@ module HTTP
       # @api public
       # @return [void]
       def close
-        @io.close if @autoclose
+        # (A file it opened, where it closes one.)
+        file = @io #: ::File
+        file.close if @autoclose
       end
 
       private
